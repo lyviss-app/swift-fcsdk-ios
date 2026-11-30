@@ -20,7 +20,7 @@ let package = Package(
                 "FCSDKiOS",
                 "WebRTC"
             ]),
-        .binaryTarget(name: "FCSDKiOS", url: "https://swiftsdk.blob.core.windows.net/client-sdk/FCSDKiOS-4.3.6-beta10.xcframework.zip", checksum: "31d8390a3eca81f8a2c267cdc0a6f4cf04134a48d92602f3077bcb04fae3980a"),
+        .binaryTarget(name: "FCSDKiOS", url: "https://swiftsdk.blob.core.windows.net/client-sdk/FCSDKiOS-4.3.6-beta11.xcframework.zip", checksum: "21310c55d2682f64f68be9888be55c3911704bc01c2dc06f7fa45b0916c86a6e"),
         .binaryTarget(name: "WebRTC", url: "https://swiftsdk.blob.core.windows.net/real-time/WebRTC-m130.xcframework.zip", checksum: "b6ba196509dc0a2217f7a940beb1236e29c2f4f7a5cbd51dfdd892ccae0c9f41")
     ]
 )
