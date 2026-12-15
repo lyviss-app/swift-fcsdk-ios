@@ -20,6 +20,8 @@ The iOS version declared in `Package.swift` and `FCSDKiOS.podspec` only lets app
 We are happy to introduce *DocC* documentation for SwiftFCSDKiOS. Simply build the documentation with **Command + Control + Shift + D** in your app and have all the documentation that you need right in Xcode.
 
 ## Version Changes
+[Version 4.3.7 ](https://github.com/lyviss-app/swift-fcsdk-ios/blob/main/Sources/SwiftFCSDKiOS/SwiftFCSDKiOS.docc/Version-4.3.7.md 'Version 4.3.7')
+
 [Version 4.3.6 ](https://github.com/lyviss-app/swift-fcsdk-ios/blob/main/Sources/SwiftFCSDKiOS/SwiftFCSDKiOS.docc/Version-4.3.6.md 'Version 4.3.6')
 
 [Version 4.3.5 ](https://github.com/lyviss-app/swift-fcsdk-ios/blob/main/Sources/SwiftFCSDKiOS/SwiftFCSDKiOS.docc/Version-4.3.5.md 'Version 4.3.5')
