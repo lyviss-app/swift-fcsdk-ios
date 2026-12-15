@@ -1,27 +1,16 @@
 # Swift FCSDK iOS
 
-## System Minimum Requirements ##
-* Xcode 14
-* Ventura 13.0
-* swift-tools-version: 5.7
-* iOS 15
+## System Requirements
+
+For supported iOS versions, devices, tools and compatibility, see the [Technical Reference](https://support.lyviss.com/technical/technical-reference-english/) on the Live Assist Reseller Portal.
+
+The iOS version declared in `Package.swift` and `FCSDKiOS.podspec` only lets applications import the SDK. It is not the supported iOS version.
 
 ## Binaries
 | **Platform / arch** | arm64  | x86_x64 |
 |---------------------|--------|---------|
 | **iOS (device)**    |   ✅   |   N/A   |
 | **iOS (simulator)** |   ✅   |    ✅   |
-
-**Important Notice**
-
-While our SDK may work on older operating systems, we only support the system minimum requirements. The system minimum requirements indicate what is available on the current latest release. Each release is cut at a commit of our SDK. That commit may support other system minimum version requirements. We do not make changes to older versions. We improve and support on top of the latest version released.
-
-
-Applications developed with FCSDKiOS are compatible on operating systems running iOS 14 and later. Due to our operating system availability, restrictions on devices that support iOS 14 and greater can be used.
-
-You may see different specs located in the `Package.swift` file or the `FCSDKiOS.podspec`. This does not mean we support a lower operating system. This is allowed in order to allow applications to import our SDK, but not use it at compile or run time with the appropriate checks in the applications code base. Some applications may wish to support older operating systems and only use FCSDKiOS if the application running it is an approved operating system.
-
-If you are having issues on an unsupported operating system, please either upgrade you application's minimum verion or exclude the SDK on the said version.
 
 #### Please follow this repository for the latest SDK notifications.
 
